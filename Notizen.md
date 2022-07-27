@@ -15,7 +15,7 @@ c) interpolieren mit rad. Basisfkt,Kriging
 
 Wie ein variogramm definiert ist, was man daraus ablesen kann
 
-einer (A) Bsp, einer (B) Implementieren, einer (A,L) Theorie
+einer (A,L) Bsp, einer (B) Implementieren, einer (A,L) Theorie
 
 #### Theoriethemen
 * Variogramm -> Korrelation, was sagt es aus, empirisch
