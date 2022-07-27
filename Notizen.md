@@ -22,3 +22,6 @@ einer (A,L) Bsp, einer (B) Implementieren, einer (A,L) Theorie
 #### Theoriethemen
 * Variogramm -> Korrelation, was sagt es aus, empirisch
 * interpolation mittels -> Radiale Basisfkt, Kriging
+* Kriging - Annemarie
+* radiale Basisfunktion - Lena
+* beide Variogramm
