@@ -1,6 +1,8 @@
 Welcome to the Interpolation wiki!
 
 ### Lenas Notizen
+unsere Themen sind auch und ausschließlich in den Vorlesungsfolien zur Vorlesung 6 zu finden: [https://bildungsportal.sachsen.de/opal/g/PEEK_VIEW_WRAPPER--31697895425--99456742439238--1648006225572939012_global/Lecture_Notes_EinfGI_L6.pdf](https://bildungsportal.sachsen.de/opal/g/PEEK_VIEW_WRAPPER--31697895425--99456742439238--1648006225572939012_global/Lecture_Notes_EinfGI_L6.pdf)
+
 herumspielen radiale Basisfkt und Kriging
 
 z.B. 100 Punkte aus Vulkanbild, Datenquelle ist egal
