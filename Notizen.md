@@ -16,9 +16,9 @@ c) interpolieren mit rad. Basisfkt,Kriging
 
 Wie ein variogramm definiert ist, was man daraus ablesen kann
 
-einer (A,L) Bsp
-einer (B) Implementieren https://scipy-cookbook.readthedocs.io/items/RadialBasisFunctions.html könnte für dich interessant sein Bjarne
-einer (A,L) Theorie
+* einer (A,L) Bsp
+* einer (B) Implementieren https://scipy-cookbook.readthedocs.io/items/RadialBasisFunctions.html könnte für dich interessant sein Bjarne
+* einer (A,L) Theorie
 
 #### Theoriethemen
 * Variogramm -> Korrelation, was sagt es aus, empirisch
